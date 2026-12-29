@@ -1,0 +1,12 @@
+test_01_watermark (__main__.RecoveryTests.test_01_watermark) ... ok
+test_02_duplicate_cdc (__main__.RecoveryTests.test_02_duplicate_cdc) ... ok
+test_03_out_of_order (__main__.RecoveryTests.test_03_out_of_order) ... ok
+test_04_schema_drift (__main__.RecoveryTests.test_04_schema_drift) ... ok
+test_05_partial_gold (__main__.RecoveryTests.test_05_partial_gold) ... ok
+test_06_financial_correction (__main__.RecoveryTests.test_06_financial_correction) ... ok
+test_07_security (__main__.RecoveryTests.test_07_security) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.009s
+
+OK

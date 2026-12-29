@@ -1,0 +1,141 @@
+{
+  "environment": "local SQLite/Python simulations",
+  "tests_run": 7,
+  "failures": 0,
+  "errors": 0,
+  "cases": [
+    {
+      "run_id": "LOCAL-DRILL-01-watermark",
+      "case": "01-watermark",
+      "expected": "Recover incorrectly advanced watermark; IDs 1,2,3 exactly once",
+      "actual": {
+        "injected_watermark": 3,
+        "restored": 1,
+        "target_ids": [
+          1,
+          2,
+          3
+        ],
+        "final_checkpoint": [
+          3,
+          3
+        ]
+      },
+      "result": "PASS",
+      "observed_at": "2026-12-29T10:40:27.232544+00:00"
+    },
+    {
+      "run_id": "LOCAL-DRILL-02-duplicate-cdc",
+      "case": "02-duplicate-cdc",
+      "expected": "Two versions and one current after replay; past city unchanged",
+      "actual": {
+        "versions": [
+          [
+            "Bengaluru",
+            "2026-01-01",
+            "2026-06-01",
+            0
+          ],
+          [
+            "Mysuru",
+            "2026-06-01",
+            null,
+            1
+          ]
+        ],
+        "past_city": "Bengaluru"
+      },
+      "result": "PASS",
+      "observed_at": "2026-12-29T10:40:27.233579+00:00"
+    },
+    {
+      "run_id": "LOCAL-DRILL-03-stale-event",
+      "case": "03-stale-event",
+      "expected": "Reject seq 3 after seq 5",
+      "actual": {
+        "current": [
+          "Chennai",
+          5
+        ],
+        "stale_applied": false
+      },
+      "result": "PASS",
+      "observed_at": "2026-12-29T10:40:27.234924+00:00"
+    },
+    {
+      "run_id": "LOCAL-DRILL-04-schema-drift",
+      "case": "04-schema-drift",
+      "expected": "Reject missing clinic_name; zero rows published",
+      "actual": {
+        "error": "clinics schema drift: missing ['clinic_name']",
+        "quarantined_file": "clinics.csv",
+        "published_rows": 0,
+        "action": "correct header and rerun"
+      },
+      "result": "PASS",
+      "observed_at": "2026-12-29T10:40:27.236767+00:00"
+    },
+    {
+      "run_id": "LOCAL-DRILL-05-partial-gold",
+      "case": "05-partial-gold",
+      "expected": "Rollback partial Gold; restart from intact Bronze twice with no duplicates",
+      "actual": {
+        "gold_after_rollback": 0,
+        "gold_after_retries": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "result": "PASS",
+      "observed_at": "2026-12-29T10:40:27.237381+00:00"
+    },
+    {
+      "run_id": "LOCAL-DRILL-06-billing-correction",
+      "case": "06-billing-correction",
+      "expected": "Revenue decreases 1000 \u2192 800; 200 overpaid; no scorecard fan-out",
+      "actual": {
+        "before_net": 1000,
+        "reconciliation": [
+          "B1",
+          800,
+          1000,
+          -200,
+          "OVERPAID"
+        ],
+        "scorecard": [
+          "Clinic",
+          2,
+          1,
+          1,
+          800
+        ]
+      },
+      "result": "PASS",
+      "observed_at": "2026-12-29T10:40:27.239605+00:00"
+    },
+    {
+      "run_id": "LOCAL-DRILL-07-security",
+      "case": "07-security",
+      "expected": "Analytics view allowed, restricted/raw and direct table reads/writes denied",
+      "actual": {
+        "allowed_columns": [
+          "appointment_id",
+          "patient_id",
+          "clinic_id",
+          "appointment_datetime",
+          "appointment_status",
+          "booking_channel"
+        ],
+        "restricted_denied": true,
+        "direct_denied": true,
+        "write_denied": true
+      },
+      "result": "PASS",
+      "observed_at": "2026-12-29T10:40:27.240439+00:00"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+appointment_date,clinic_name,city,booking_channel,appointments
+2026-12-15,CareBridge Clinic 1,Bengaluru,PHONE,981
+2026-12-15,CareBridge Clinic 1,Bengaluru,WALK_IN,986
+2026-12-15,CareBridge Clinic 1,Bengaluru,WEB,976
+2026-12-15,CareBridge Clinic 2,Mysuru,PHONE,1031
+2026-12-15,CareBridge Clinic 2,Mysuru,WALK_IN,1029
+2026-12-15,CareBridge Clinic 2,Mysuru,WEB,985
+2026-12-15,CareBridge Clinic 3,Hyderabad,PHONE,994
+2026-12-15,CareBridge Clinic 3,Hyderabad,WALK_IN,1070
+2026-12-15,CareBridge Clinic 3,Hyderabad,WEB,981
+2026-12-15,CareBridge Clinic 4,Chennai,PHONE,993
+2026-12-15,CareBridge Clinic 4,Chennai,WALK_IN,1028
+2026-12-15,CareBridge Clinic 4,Chennai,WEB,1014
+2026-12-15,CareBridge Clinic 5,Pune,PHONE,958
+2026-12-15,CareBridge Clinic 5,Pune,WALK_IN,993
+2026-12-15,CareBridge Clinic 5,Pune,WEB,981

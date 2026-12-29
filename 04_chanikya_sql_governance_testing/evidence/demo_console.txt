@@ -1,0 +1,20 @@
+{
+  "run_id": "CB-DEMO-001-serve",
+  "batch_id": "CB-DEMO-001",
+  "stage": "SQL_SERVING_LOCAL",
+  "started_at": "2026-12-29T10:38:49.045674+00:00",
+  "ended_at": "2026-12-29T10:38:50.227907+00:00",
+  "duration_seconds": 1.182,
+  "status": "SUCCESS",
+  "error": null,
+  "retry_count": 0,
+  "kpi_result_rows": {
+    "01_daily_appointments": 15,
+    "02_appointment_rates": 5,
+    "03_monthly_revenue": 5,
+    "04_payment_reconciliation": 15000,
+    "05_visit_frequency": 15000,
+    "06_clinic_scorecard": 5,
+    "07_historical_clinic": 5
+  }
+}
