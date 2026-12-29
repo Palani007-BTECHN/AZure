@@ -1,0 +1,75 @@
+[
+  {
+    "dataset": "clinics",
+    "source_file": "clinics.csv",
+    "sha256": "277f3501573497a836e90d47c3e59d0f03527870a3dd82b2ba42bc9f65184b2d",
+    "batch_id": "CB-DEMO-001",
+    "source_count": 5,
+    "target_count": 5,
+    "status": "PASS"
+  },
+  {
+    "dataset": "appointments",
+    "source_file": "appointments.csv",
+    "sha256": "d925d4f6eb679184979a2f5fa356fab0eb9362e41cd2ffd5b493e6a47ce204c0",
+    "batch_id": "CB-DEMO-001",
+    "source_count": 15000,
+    "target_count": 15000,
+    "status": "PASS"
+  },
+  {
+    "dataset": "visits",
+    "source_file": "visits.csv",
+    "sha256": "454ac48f7cbf423c343b76aeabb8db2f4ffc02f9ba60a8c3bc270d2e19ebaed4",
+    "batch_id": "CB-DEMO-001",
+    "source_count": 15000,
+    "target_count": 15000,
+    "status": "PASS"
+  },
+  {
+    "dataset": "billing",
+    "source_file": "billing.csv",
+    "sha256": "b2820b90be4c843f0ce0b304d8a79f76d07b4df39e84df8b9059df9cc846a391",
+    "batch_id": "CB-DEMO-001",
+    "source_count": 15000,
+    "target_count": 15000,
+    "status": "PASS"
+  },
+  {
+    "dataset": "payments",
+    "source_file": "payments.csv",
+    "sha256": "79fef0db2731c3e43b3e476a2b74626d1aeadd57ec4e5141ed8f3fa69c6d47b8",
+    "batch_id": "CB-DEMO-001",
+    "source_count": 15000,
+    "target_count": 15000,
+    "status": "PASS"
+  },
+  {
+    "dataset": "billing",
+    "metric": "gross_amount",
+    "source_total": "79127917",
+    "target_total": "79127917.00",
+    "status": "PASS"
+  },
+  {
+    "dataset": "billing",
+    "metric": "discount_amount",
+    "source_total": "2245471",
+    "target_total": "2245471.00",
+    "status": "PASS"
+  },
+  {
+    "dataset": "billing",
+    "metric": "net_amount",
+    "source_total": "76882446",
+    "target_total": "76882446.00",
+    "status": "PASS"
+  },
+  {
+    "dataset": "payments",
+    "metric": "payment_amount",
+    "source_total": "76882446",
+    "target_total": "76882446.00",
+    "status": "PASS"
+  }
+]

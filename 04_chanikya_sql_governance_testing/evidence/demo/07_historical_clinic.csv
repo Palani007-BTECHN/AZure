@@ -1,0 +1,6 @@
+clinic_id,clinic_name,city,region,effective_from,effective_to,current_flag
+C001,CareBridge Clinic 1,Bengaluru,South,2026-12-29T00:00:00,,1
+C002,CareBridge Clinic 2,Mysuru,South,2026-12-29T00:00:00,,1
+C003,CareBridge Clinic 3,Hyderabad,South,2026-12-29T00:00:00,,1
+C004,CareBridge Clinic 4,Chennai,South,2026-12-29T00:00:00,,1
+C005,CareBridge Clinic 5,Pune,West,2026-12-29T00:00:00,,1

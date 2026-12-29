@@ -1,0 +1,8 @@
+{
+  "dataset": "billing",
+  "record_key": "B0000001",
+  "source_file": "billing.csv",
+  "source_sha256": "b2820b90be4c843f0ce0b304d8a79f76d07b4df39e84df8b9059df9cc846a391",
+  "batch_id": "CB-DEMO-001",
+  "net_amount": 313
+}
