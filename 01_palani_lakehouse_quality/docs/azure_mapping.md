@@ -1,0 +1,1 @@
+# Azure mapping\n- ADLS Gen2: data/raw, data/quality (validated/Silver), curated/Gold.\n- Use managed identity + Entra ID RBAC/ACL; never store account keys in code.\n- Keep source file, checksum, ingest timestamp, batch ID and processing status in batch metadata.\n- Partition by ingest date and source; avoid high-cardinality partitioning.\n
