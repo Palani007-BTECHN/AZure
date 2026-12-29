@@ -1,0 +1,34 @@
+[
+  {
+    "source_name": "patients",
+    "path": "data/raw/patients.csv",
+    "format": "csv",
+    "load_type": "incremental",
+    "watermark_column": "updated_at",
+    "business_key": "patient_id"
+  },
+  {
+    "source_name": "appointments",
+    "path": "data/raw/appointments.csv",
+    "format": "csv",
+    "load_type": "incremental",
+    "watermark_column": "updated_at",
+    "business_key": "appointment_id"
+  },
+  {
+    "source_name": "billing",
+    "path": "data/raw/billing.csv",
+    "format": "csv",
+    "load_type": "incremental",
+    "watermark_column": "updated_at",
+    "business_key": "bill_id"
+  },
+  {
+    "source_name": "visits",
+    "path": "data/raw/visits.csv",
+    "format": "csv",
+    "load_type": "full",
+    "watermark_column": "",
+    "business_key": "visit_id"
+  }
+]
